@@ -1,0 +1,25 @@
+stages: [publish]
+
+publish_three_channels:
+  stage: publish
+  image: python:3.12-slim
+  before_script:
+    - apt-get update && apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core
+    - pip install --no-cache-dir -r requirements.txt
+    - mkdir -p tokens output
+    - |
+      for n in 1 2 3; do
+        var="YT_CHANNEL_${n}_TOKEN_B64"
+        eval "value=\$$var"
+        if [ -n "$value" ]; then printf '%s' "$value" | base64 -d > "tokens/channel_${n}.json"; fi
+      done
+  script:
+    - python -m app.runner
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
+    - if: '$CI_PIPELINE_SOURCE == "web"'
+      when: manual
+  artifacts:
+    when: always
+    paths: [output/]
+    expire_in: 7 days
