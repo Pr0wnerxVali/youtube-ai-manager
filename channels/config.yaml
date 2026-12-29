@@ -1,0 +1,28 @@
+channels:
+  - id: channel_1
+    name: "Channel 1"
+    niche: "Replace with a focused topic"
+    language: "en"
+    voice: "en-US-AriaNeural"
+    enabled: true
+  - id: channel_2
+    name: "Channel 2"
+    niche: "Replace with a different focused topic"
+    language: "en"
+    voice: "en-US-GuyNeural"
+    enabled: true
+  - id: channel_3
+    name: "Channel 3"
+    niche: "Replace with a third distinct topic"
+    language: "en"
+    voice: "en-US-JennyNeural"
+    enabled: true
+
+video:
+  width: 1080
+  height: 1920
+  scenes: 6
+  target_seconds: 45
+  category_id: "27"
+  privacy_status: "private"
+  made_for_kids: false
