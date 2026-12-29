@@ -1,22 +1,22 @@
 channels:
   - id: channel_1
-    name: "Wissen in 60 Sekunden"
+    name: "FaktenBlitz"
     niche: "Überraschende, gut belegte Fakten aus Wissenschaft, Weltraum, menschlichem Körper und Alltag"
     language: "de"
     voice: "de-DE-KatjaNeural"
     enabled: true
   - id: channel_2
-    name: "Mindset und Disziplin"
+    name: "LevelUp"
     niche: "Motivation, Disziplin, Gewohnheiten, Psychologie und persönliche Entwicklung; keine leeren Erfolgsversprechen"
     language: "de"
     voice: "de-DE-ConradNeural"
     enabled: true
   - id: channel_3
-    name: "Geschichte und Mysterien"
+    name: "Zeitgeheimnis"
     niche: "Spannende historische Ereignisse, alte Zivilisationen und ungelöste Rätsel; Fakten klar von Legenden trennen"
     language: "de"
     voice: "de-DE-AmalaNeural"
-    enabled: true
+    enabled: false
 
 video:
   width: 1080
